@@ -18,14 +18,14 @@ ul{padding-left:1.3em} li{margin:.5em 0}
 <body>
 <a class="back" href="index.html">← Qiandazi</a>
 <h1>Privacy Policy</h1>
-<p class="date">Effective: October 2026</p>
+<p class="date">Effective: December 31, 2026</p>
 
 <h2>1. We collect nothing</h2>
 <p>Qiandazi is a fully local app:</p>
 <ul>
 <li>No accounts, no sign-in, no user profiles.</li>
 <li>No backend server — all your data (items, records, ledger entries, backups) is stored only on your own device.</li>
-<li>We never see, transmit, sell, or share your data, because it never leaves your device.</li>
+<li>We never receive, sell, or share your data. The only data about your items that the app sends off your device is a domain name, for the optional domain lookup described in section 4.</li>
 </ul>
 
 <h2>2. No tracking, no ads, no analytics</h2>
@@ -41,12 +41,14 @@ ul{padding-left:1.3em} li{margin:.5em 0}
 <li>You can disable notifications at any time in the app's settings or in your system settings.</li>
 </ul>
 
-<h2>4. Domain lookups</h2>
+<h2>4. Domain lookups (optional, sends domain names to third parties)</h2>
 <ul>
-<li>Domain lookup only happens when <strong>you</strong> tap "Query" on a domain item (or enable the auto-refresh option in settings).</li>
-<li>When a lookup runs, the app sends the domain name to public RDAP / WHOIS services to retrieve public registration information (e.g., expiry date).</li>
-<li>No personal data is sent with these requests — only the domain name itself.</li>
-<li>Results are cached locally to avoid unnecessary repeated queries.</li>
+<li>Automatic lookup is <strong>off</strong> until you allow it, either when the app asks as you add your first domain or later in Settings. You can turn it off at any time and enter dates by hand.</li>
+<li>When it is on, the app looks up your domain items when you add or edit one, after you mark one renewed, and when you return to the app and a refresh is due. It also periodically downloads the public RDAP server list from IANA.</li>
+<li>Tapping "Check now" (立即查询) on a domain's detail page runs a single lookup, even if automatic lookup is off.</li>
+<li>A lookup sends the domain name to third-party public RDAP or WHOIS services (the registry for that domain ending) to retrieve registration information such as the expiry date. RDAP uses HTTPS; WHOIS is an unencrypted protocol.</li>
+<li>Item names, amounts, and other records are not sent. As with any internet connection, those services can see your IP address, and their own policies apply.</li>
+<li>Results are cached on your device.</li>
 </ul>
 
 <h2>5. Backups</h2>
@@ -61,14 +63,14 @@ ul{padding-left:1.3em} li{margin:.5em 0}
 <hr class="hr">
 
 <h1>隐私政策</h1>
-<p class="date">生效日期：2026 年 10 月</p>
+<p class="date">生效日期：2026 年 12 月 31 日</p>
 
 <h2>1. 我们不收集任何数据</h2>
 <p>钱搭子是一个完全本地化的应用：</p>
 <ul>
 <li>无需账号、无需登录、无用户画像。</li>
 <li>没有后端服务器——您的所有数据（事项、记录、流水、备份）只保存在您自己的设备上。</li>
-<li>我们看不到、也不会传输、出售或共享您的数据，因为数据从不离开您的设备。</li>
+<li>我们不会收到、出售或分享您的数据。应用向设备外发送的事项数据只有一项：可选的域名查询功能中的域名，见第 4 节。</li>
 </ul>
 
 <h2>2. 无追踪、无广告、无统计</h2>
@@ -84,12 +86,14 @@ ul{padding-left:1.3em} li{margin:.5em 0}
 <li>您可以随时在应用设置或系统设置中关闭通知。</li>
 </ul>
 
-<h2>4. 域名查询</h2>
+<h2>4. 域名查询（可选功能，会向第三方发送域名）</h2>
 <ul>
-<li>域名查询仅在<strong>您主动点击"查询"</strong>时触发（或在设置中开启自动刷新后）。</li>
-<li>查询时，应用会向公开的 RDAP / WHOIS 服务发送该域名，获取其公开注册信息（如到期日）。</li>
-<li>查询请求不携带任何个人数据——只包含域名本身。</li>
-<li>查询结果会缓存在本地，避免不必要的重复查询。</li>
+<li>在您允许之前，自动查询是<strong>关闭</strong>的。您可以在首次添加域名时的弹窗里允许，或之后在设置中开启；随时可以关闭，改为手动填写日期。</li>
+<li>开启后，应用会在您新增或编辑域名事项、标记续费之后，以及回到应用且到了刷新时间时查询；并会定期从 IANA 下载公开的 RDAP 服务器列表。</li>
+<li>在域名详情页点"立即查询"会执行一次查询，即使自动查询处于关闭状态。</li>
+<li>查询时，应用会把域名发送给第三方公共 RDAP 或 WHOIS 服务（该域名后缀的注册局），获取到期日等注册信息。RDAP 使用 HTTPS；WHOIS 是明文协议。</li>
+<li>事项名称、金额和其他记录不会发送。和任何网络连接一样，对方能看到您的 IP 地址，并适用其自身的政策。</li>
+<li>查询结果缓存在您的设备上。</li>
 </ul>
 
 <h2>5. 备份</h2>
